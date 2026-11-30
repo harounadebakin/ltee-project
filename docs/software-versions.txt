@@ -1,0 +1,21 @@
+Name        Version  Build                     Size  Kind   Source
+bcftools    1.25     h118bc1c_1          954.08 KiB  conda  https://conda.anaconda.org/bioconda
+bwa         0.7.19   h577a1d6_1          638.92 KiB  conda  https://conda.anaconda.org/bioconda
+fastqc      0.13.0   hdfd78af_0           12.37 MiB  conda  https://conda.anaconda.org/bioconda
+graphviz    14.1.2   h8b86629_0            2.31 MiB  conda  https://conda.anaconda.org/conda-forge
+ipykernel   7.4.0    pyh4a3486f_0        140.69 KiB  conda  https://conda.anaconda.org/conda-forge
+ipywidgets  8.1.9    pyhd8ed1ab_0        113.00 KiB  conda  https://conda.anaconda.org/conda-forge
+jupyterlab  4.6.6    pyhd8ed1ab_0         12.68 MiB  conda  https://conda.anaconda.org/conda-forge
+matplotlib  3.11.2   py313h4488465_1      14.54 KiB  conda  https://conda.anaconda.org/conda-forge
+multiqc     1.35     pyhdfd78af_2          4.06 MiB  conda  https://conda.anaconda.org/bioconda
+nextflow    26.10.7  h2a3209d_0           40.96 MiB  conda  https://conda.anaconda.org/bioconda
+notebook    7.6.5    pyh5ded981_0          4.49 MiB  conda  https://conda.anaconda.org/conda-forge
+pandas      2.3.3    py313h08cd8bf_2      14.22 MiB  conda  https://conda.anaconda.org/conda-forge
+papermill   2.7.0    pyhd8ed1ab_0         69.24 KiB  conda  https://conda.anaconda.org/conda-forge
+python      3.13.18  hf47f18c_100_cp313   23.18 MiB  conda  https://conda.anaconda.org/conda-forge
+pyyaml      6.0.3    py313h2af15c8_4     221.15 KiB  conda  https://conda.anaconda.org/conda-forge
+qtconsole   5.7.2    pyhd8ed1ab_0          8.35 KiB  conda  https://conda.anaconda.org/conda-forge
+quarto      1.11.9   h23e621e_0           24.28 MiB  conda  https://conda.anaconda.org/conda-forge
+samtools    1.25     h9dcdb79_0          496.78 KiB  conda  https://conda.anaconda.org/bioconda
+snakefmt    2.1.0    pyhdfd78af_0         49.94 KiB  conda  https://conda.anaconda.org/bioconda
+snakemake   9.27.2   hdfd78af_0           11.07 KiB  conda  https://conda.anaconda.org/bioconda
