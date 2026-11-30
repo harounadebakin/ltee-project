@@ -1,3 +1,5 @@
+DOI: 10.5281/zenodo.24680439
+
 # LTEE variant calling
 
 Variant calling on three *E. coli* clones from population Ara-3 of Richard
